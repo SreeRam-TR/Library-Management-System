@@ -1,0 +1,25 @@
+# Environment file
+.env
+
+# Uploads
+uploads/profile_photos/*
+!uploads/profile_photos/.gitkeep
+uploads/books/*
+!uploads/books/.gitkeep
+.htaccess
+.user.ini
+BLOB_STORAGE_INFO.md
+TROUBLESHOOTING.md
+SETUP_GUIDE.md
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
